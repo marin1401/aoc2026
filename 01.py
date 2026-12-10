@@ -1,3 +1,5 @@
+# Day 01
+
 from collections import Counter
 import math
 
