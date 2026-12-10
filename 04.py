@@ -1,3 +1,5 @@
+# Day 04
+
 from collections import defaultdict
 
 with open('./04.txt') as my_input:
