@@ -1,3 +1,5 @@
+# Day 03
+
 with open('./03.txt') as my_input:
     input_lines = my_input.read().splitlines()
 
