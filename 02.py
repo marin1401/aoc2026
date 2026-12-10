@@ -1,3 +1,5 @@
+# Day 02
+
 from collections import Counter
 
 with open('./02.txt') as my_input:
